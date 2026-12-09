@@ -1,5 +1,5 @@
 # E-Commerce-Data-Analysis-SQL-Automation-Python-EDA-Power-BI
-
+![Alt text](https://github.com/Kunalsmule/E-Commerce-Data-Analysis-SQL-Automation-Python-EDA-Power-BI/blob/main/Screenshot%20(9).png)
 Project Overview
 
 Developed an end to end e-commerce analytics solution to transform transactional data into actionable business insights. Leveraged SQL Server, Python, and Power BI to analyze sales, customer behaviour, product and seller performance, delivery operations, and customer satisfaction.
