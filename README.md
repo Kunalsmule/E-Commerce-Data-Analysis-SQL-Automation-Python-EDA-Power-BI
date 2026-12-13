@@ -2,7 +2,7 @@
 ![Alt text](https://github.com/Kunalsmule/E-Commerce-Data-Analysis-SQL-Automation-Python-EDA-Power-BI/blob/main/Screenshot%20(9).png)
 ![Alt text](https://github.com/Kunalsmule/E-Commerce-Data-Analysis-SQL-Automation-Python-EDA-Power-BI/blob/main/Screenshot%202026-12-13%20120842.png)
 ![Alt text](https://github.com/Kunalsmule/E-Commerce-Data-Analysis-SQL-Automation-Python-EDA-Power-BI/blob/main/Screenshot%202026-12-13%20120827.png).
-![Alt text]
+![Alt text](https://github.com/Kunalsmule/E-Commerce-Data-Analysis-SQL-Automation-Python-EDA-Power-BI/blob/main/Screenshot%202026-12-13%20120858.png).
 
 Project Overview
 
